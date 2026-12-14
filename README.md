@@ -1,181 +1,181 @@
- <div align="center">
 
-# 🛡️ LINUX INTERNAL NETWORK SECURITY ASSESSMENT
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/samuelmuchirasec/sammuchirasec/main/Cybersecurity%20Practitioner%20Neon%20SOC%20Banner.png"
+    alt="Cybersecurity and IT Support Professional Banner"
+    width="100%"
+  />
+</p>
 
-### `RECONNAISSANCE` • `ENUMERATION` • `ANALYSIS` • `RISK ASSESSMENT`
+<h1 align="center">Samuel Murimi Muchira</h1>
 
-**Practical Network Security | Kali Linux | Nmap | Linux Administration**
+<h3 align="center">
+  IT Support & Cybersecurity Enthusiast | Aspiring SOC Analyst
+</h3>
 
-[![Kali Linux](https://img.shields.io/badge/Kali_Linux-Security-blue?logo=kalilinux&logoColor=white)](https://www.kali.org/)
-![Network Security](https://img.shields.io/badge/Network-Security-00bcd4)
-![Nmap](https://img.shields.io/badge/Tool-Nmap-1679A7)
-![Linux](https://img.shields.io/badge/Platform-Linux-black?logo=linux)
-![Status](https://img.shields.io/badge/Assessment-Completed-success)
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=IT+Support+%26+Technical+Troubleshooting;Cybersecurity+%26+Security+Operations;Network+Security+%26+Administration;Linux+%26+Windows+Administration;Vulnerability+Assessment;Building+Practical+IT+%26+Security+Labs"
+    alt="Typing SVG"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/samuelmuchirasec">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/samuel-murimi-39a3b53a4/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
-`01` NETWORK DISCOVERY　 →　 `02` PORT SCANNING　 →　 `03` SERVICE ENUMERATION
+## 👨‍💻 About Me
 
-`04` SECURITY ANALYSIS　 →　 `05` RISK ASSESSMENT
+I'm an IT Support and Cybersecurity enthusiast passionate about technology, troubleshooting, network security, and protecting digital environments.
+
+My interests span both IT infrastructure and cybersecurity, with a focus on providing technical support, maintaining systems, identifying security vulnerabilities, and developing practical security monitoring skills.
+
+I enjoy learning through hands-on labs, practical exercises, technical documentation, and personal projects.
+
+I'm continuously developing my skills in:
+
+- IT Support and Help Desk Operations
+- Windows and Linux Administration
+- Hardware and Software Troubleshooting
+- Network Configuration and Troubleshooting
+- Cybersecurity Fundamentals
+- Security Operations Center (SOC)
+- Vulnerability Assessment
+- Security Monitoring and Incident Analysis
+
+This GitHub profile showcases my technical projects, cybersecurity labs, IT support exercises, documentation, and continuous learning journey.
+
+## 🛠️ Technical Skills
+
+### 💻 IT Support & System Administration
+
+- Windows Operating Systems
+- Linux Administration (Ubuntu & Kali Linux)
+- Hardware and Software Troubleshooting
+- Operating System Installation and Configuration
+- User Account and Access Management
+- Network Connectivity Troubleshooting
+- TCP/IP, DNS and DHCP Fundamentals
+- System Maintenance and Documentation
+- Technical Support and Help Desk Fundamentals
+
+### 🔐 Cybersecurity & Security Operations
+
+- Security Operations Center (SOC) Fundamentals
+- Vulnerability Assessment
+- Network Security
+- Web Application Security
+- Security Monitoring and Log Analysis
+- Incident Detection and Analysis
+- Penetration Testing Fundamentals
+- Security Awareness and Risk Management
+
+### 🧰 Tools & Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
+
+### 📚 Frameworks & Standards
+
+- MITRE ATT&CK Framework
+- OWASP Top 10
+- NIST Cybersecurity Framework (CSF)
 
 ---
 
-**Documenting practical skills. Building technical experience. Strengthening security.**
+## 🚀 Featured Projects & Practical Labs
 
-</div>
+| Project | Description | Status |
+|---|---|---|
+| Home SOC Lab | Security monitoring, log collection and threat detection using Wazuh, Ubuntu and Windows. | In Progress |
+| Network Security Assessment | Network discovery, port scanning and security analysis using Nmap and Wireshark. | In Progress |
+| Web Application Security Lab | Authorized vulnerability testing using OWASP Juice Shop and Burp Suite. | In Progress |
+| Linux System Administration | Linux user management, permissions, system configuration and troubleshooting. | In Progress |
+| IT Support & Troubleshooting Lab | Practical Windows troubleshooting, system maintenance and network support exercises. | In Progress |
+| AI Security Lab | Exploring AI security concepts, emerging threats and practical applications. | In Progress |
 
 ---
 
-## 1. Project Overview
+## 🎓 Training & Continuous Learning
 
-This project documents a structured Linux network security assessment conducted in a controlled lab environment.
+- Google Cybersecurity training – Completed.
+- IBM Ethical Hacking training through Coursera – Ongoing.
+- TryHackMe – Practical cybersecurity exercises.
+- Hack The Box – Hands-on security challenges.
+- Personal IT support and cybersecurity lab development.
 
-The assessment focused on network discovery, port scanning, service enumeration, service validation, evidence collection, and security risk assessment.
+---
 
-It demonstrates practical cybersecurity skills using Kali Linux and commonly used network security tools.
+## 🌐 Learning Platforms
 
-## 2. Assessment Objectives
+<p>
+  <a href="https://tryhackme.com/">
+    <img src="https://img.shields.io/badge/TryHackMe-Platform-red?style=flat-square&logo=tryhackme" alt="TryHackMe"/>
+  </a>
+  <a href="https://www.hackthebox.com/">
+    <img src="https://img.shields.io/badge/Hack_The_Box-Platform-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box"/>
+  </a>
+  <a href="https://www.coursera.org/">
+    <img src="https://img.shields.io/badge/Coursera-Learning-0056D2?style=flat-square&logo=coursera" alt="Coursera"/>
+  </a>
+</p>
 
-- Document the assessment environment and scope.
-- Examine network configuration and connectivity.
-- Identify reachable network hosts.
-- Discover open, closed, and filtered ports.
-- Enumerate running services.
-- Perform basic operating system identification.
-- Validate discovered services.
-- Research potential security weaknesses.
-- Document findings and recommendations.
+---
 
-## 3. Tools & Technologies
+## 🎯 Career Interests
 
-| Tool | Purpose |
-|---|---|
-| Kali Linux | Security assessment environment |
-| Nmap | Host discovery and port scanning |
-| Curl | HTTP service validation |
-| OpenSSL | SSL/TLS inspection |
-| Linux CLI | Network configuration and troubleshooting |
-| Git | Version control |
-| GitHub | Project hosting and documentation |
-| Markdown | Technical reporting |
+I'm interested in opportunities where I can apply my technical knowledge, develop practical experience, and contribute to secure and reliable IT environments.
 
-## 4. Assessment Methodology
+- IT Support Technician
+- IT Help Desk Analyst
+- Technical Support Specialist
+- Junior System Administrator
+- Network Support Technician
+- Junior SOC Analyst
+- Junior Cybersecurity Analyst
+- IT Security Support
+- Vulnerability Assessment
 
-1. **Planning:** Defined assessment objectives and scope.
-2. **Discovery:** Examined network configuration and host connectivity.
-3. **Scanning:** Identified accessible network ports.
-4. **Enumeration:** Investigated discovered services.
-5. **Validation:** Verified service responses.
-6. **Risk Assessment:** Reviewed observations and potential security implications.
-7. **Reporting:** Documented findings and supporting evidence.
+---
 
-## 5. Key Observations
+## 🤝 Let's Connect
 
-A web service associated with NessusWWW was identified on TCP port `8834`.
+I'm always open to connecting with IT professionals, cybersecurity enthusiasts, recruiters, and fellow learners.
 
-| Assessment Area | Observation |
-|---|---|
-| Identified service | NessusWWW-associated HTTPS service |
-| Port | TCP 8834 |
-| HTTP response | HTTP 200 OK |
-| Exact software version | Not established |
-| Confirmed exploitable vulnerability | None identified |
-| Testing approach | Non-destructive |
+<p>
+  <a href="https://github.com/samuelmuchirasec">
+    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/samuel-murimi-39a3b53a4/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
 
-### Security Header Observations
+---
 
-- HTTP Strict Transport Security (HSTS)
-- Content Security Policy (CSP)
-- X-Frame-Options
-- X-Content-Type-Options
-- Legacy security headers
+<p align="center">
+  <i>Learning. Troubleshooting. Securing. Building. Improving.</i>
+</p>
 
-These observations require interpretation in the context of the service configuration and do not independently establish an exploitable vulnerability.
-
-## 6. Repository Structure
-
-```text
-linux-internal-assessment/
-│
-├── discovery/
-├── enumeration/
-├── evidence/
-├── planning/
-├── reports/
-├── scans/
-├── vulnerability-research/
-│
-└── README.md
+<p align="center">
+  <sub>© 2026 Samuel Murimi Muchira | IT Support & Cybersecurity</sub>
+</p>
 ```
-
-## 7. Evidence Collection
-
-The `evidence/` directory contains screenshots and supporting records documenting:
-
-- Assessment scope and planning
-- Kali Linux network configuration
-- Target connectivity checks
-- Host discovery
-- Common and full port scans
-- Service version detection
-- Service validation
-- Operating system identification
-- Service enumeration
-
-## 8. Reports
-
-- [Final Assessment Report](reports/04-final-report.md)
-- [Risk Assessment and Supporting Reports](reports/)
-
-## 9. Skills Demonstrated
-
-- Linux administration
-- Network reconnaissance
-- TCP port scanning
-- Service enumeration
-- Network troubleshooting
-- HTTP/HTTPS validation
-- SSL/TLS inspection
-- Security-header analysis
-- Vulnerability research
-- Evidence collection
-- Technical documentation
-- Security risk assessment
-- Git and GitHub
-
-## 10. Scope & Limitations
-
-- Exploitation testing was not performed.
-- No confirmed exploitable vulnerability was established.
-- The exact Nessus software version was not verified.
-- Some operating system identification observations require further validation.
-- Remediation was not independently tested.
-
-The findings should be interpreted as assessment observations, not proof of a successful compromise or a complete security audit.
-
-## 11. Future Improvements
-
-- Verify the target host's identity and network configuration.
-- Reconcile any overlapping Kali and target IP addresses.
-- Validate operating system identification results.
-- Expand service and TLS configuration analysis.
-- Conduct further authorized vulnerability validation.
-- Perform remediation verification.
-
-## 12. Professional Focus
-
-I am developing practical skills in **IT support, Linux administration, networking, and cybersecurity**.
-
-My interests include entry-level IT support, junior network support, security operations, and cybersecurity opportunities where I can apply hands-on technical knowledge and continue developing professionally.
-
----
-
-<div align="center">
-
-### BUILDING • LEARNING • SECURING
-
-**Practical skills. Technical growth. Stronger security.**
-
-[GitHub Profile](https://github.com/samuelmuchirasec)
-
-</div>

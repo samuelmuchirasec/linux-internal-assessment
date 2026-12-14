@@ -1,0 +1,4 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.0.2.15/24 fd17:625c:f037:2:df6e:d22f:7a4b:8990/64 fd17:625c:f037:2:a00:27ff:fe2e:4d84/64 fe80::a00:27ff:fe2e:4d84/64 
+default via 10.0.2.2 dev eth0 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev eth0 proto kernel scope link src 10.0.2.15 metric 100 

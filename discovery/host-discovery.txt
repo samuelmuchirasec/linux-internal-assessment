@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Thu Dec 10 23:58:29 2026 as: /usr/lib/nmap/nmap -sn -oN discovery/host-discovery.txt 10.0.2.0/24
+Nmap scan report for 10.0.2.2
+Host is up (0.00038s latency).
+MAC Address: 52:54:00:12:35:00 (QEMU virtual NIC)
+Nmap scan report for 10.0.2.3
+Host is up (0.00089s latency).
+MAC Address: 52:54:00:12:35:00 (QEMU virtual NIC)
+Nmap scan report for 10.0.2.15
+Host is up.
+# Nmap done at Thu Dec 10 23:58:36 2026 -- 256 IP addresses (3 hosts up) scanned in 7.05 seconds

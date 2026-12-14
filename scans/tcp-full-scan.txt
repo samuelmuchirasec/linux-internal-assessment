@@ -1,0 +1,8 @@
+# Nmap 7.99 scan initiated Sat Dec 12 11:17:19 2026 as: /usr/lib/nmap/nmap -sS -p- -T3 --stats-every 10s -oN scans/tcp-full-scan.txt 10.0.2.15
+Nmap scan report for 10.0.2.15
+Host is up (0.00023s latency).
+Not shown: 65534 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+8834/tcp open  nessus-xmlrpc
+
+# Nmap done at Sat Dec 12 12:32:58 2026 -- 1 IP address (1 host up) scanned in 4538.52 seconds

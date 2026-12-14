@@ -1,0 +1,18 @@
+# Nmap 7.99 scan initiated Sat Dec 12 12:48:38 2026 as: /usr/lib/nmap/nmap -p8834 --script ssl-cert,http-title -oN enumeration/8834-web-enumeration.txt 10.0.2.15
+Nmap scan report for 10.0.2.15
+Host is up (0.00016s latency).
+
+PORT     STATE SERVICE
+8834/tcp open  nessus-xmlrpc
+| ssl-cert: Subject: commonName=kali/organizationName=Nessus Users United/stateOrProvinceName=NY/countryName=US
+| Issuer: commonName=Nessus Certification Authority/organizationName=Nessus Users United/stateOrProvinceName=NY/countryName=US
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-12-11T18:07:55
+| Not valid after:  2030-12-10T18:07:55
+| MD5:     9ffe 2d66 f99d 020e 1c88 aa97 95f7 1d46
+| SHA-1:   eb48 6a86 9fbb f310 04ee bfd6 68b0 0a94 6151 ddcc
+|_SHA-256: 7b60 5e33 a39a 10bf 7b0c c8da 4974 2b9a 2d74 81a8 57f8 296a cdc3 a406 4a79 f9d7
+
+# Nmap done at Sat Dec 12 12:48:42 2026 -- 1 IP address (1 host up) scanned in 3.94 seconds

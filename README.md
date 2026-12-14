@@ -1,38 +1,32 @@
  <p align="center">
   <img
-    src="assets/linux-internal-assessment-banner.png"
-    alt="Linux Internal Network Security Assessment Banner"
+    src="https://raw.githubusercontent.com/samuelmuchirasec/sammuchirasec/main/Cybersecurity%20Practitioner%20Neon%20SOC%20Banner.png"
+    alt="Samuel Murimi Muchira - Cybersecurity and IT Support Professional"
     width="100%"
   />
 </p>
 
 <h1 align="center">Linux Internal Network Security Assessment</h1>
 
-<h3 align="center">
-  Linux Administration | Network Reconnaissance | Cybersecurity
-</h3>
+<h3 align="center">Linux Administration | Network Security | Cybersecurity Assessment</h3>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Linux+Network+Security+Assessment;Network+Discovery+%26+Reconnaissance;TCP+Port+Scanning+with+Nmap;Linux+Service+Enumeration;HTTP+%26+HTTPS+Security+Analysis;Technical+Reporting+%26+Documentation"
-    alt="Animated project description"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Linux+Network+Security+Assessment;Network+Discovery+%26+Reconnaissance;TCP+Port+Scanning+with+Nmap;Linux+Service+Enumeration;HTTP+%26+HTTPS+Security+Analysis;Security+Assessment+%26+Reporting" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-  <img src="https://img.shields.io/badge/Focus-Network_Security-00BCD4?style=for-the-badge" alt="Network Security"/>
-  <img src="https://img.shields.io/badge/Tool-Nmap-4682B4?style=for-the-badge" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/Environment-Linux-black?style=for-the-badge&logo=linux" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Project-Hands--On_Lab-7B1FA2?style=for-the-badge" alt="Hands-on Lab"/>
+  <img src="https://img.shields.io/badge/Platform-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Environment-Linux-black?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/Focus-Network_Security-00BCD4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Assessment-Hands--On_Lab-7B1FA2?style=for-the-badge" />
 </p>
 
 <p align="center">
   <a href="https://github.com/samuelmuchirasec">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/samuel-murimi-39a3b53a4/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
@@ -40,83 +34,81 @@
 
 ## 🔎 Project Overview
 
-The **Linux Internal Network Security Assessment** is a practical cybersecurity project documenting a structured assessment of network exposure and service security within a controlled lab environment.
+The **Linux Internal Network Security Assessment** is a hands-on cybersecurity project focused on examining network exposure, identifying accessible services, and reviewing potential security weaknesses within a controlled lab environment.
 
-The project demonstrates the use of Kali Linux and network assessment tools to examine network configuration, identify reachable hosts, discover exposed ports, enumerate services, validate service responses, and investigate potential security weaknesses.
+Using Kali Linux and network assessment utilities, this project follows a structured workflow covering network discovery, TCP port scanning, service enumeration, HTTP/HTTPS validation, security analysis, and technical reporting.
 
-It follows a practical security assessment workflow, from initial planning and reconnaissance to technical analysis, evidence collection, and final reporting.
+The project demonstrates practical application of Linux command-line operations, networking fundamentals, reconnaissance techniques, evidence collection, and cybersecurity documentation.
 
-The repository contains assessment documentation, scan outputs, supporting evidence, vulnerability research, and technical reports.
-
-## 🎯 Assessment Objectives
+## 🎯 Project Objectives
 
 - Examine and document the assessment environment.
-- Establish the assessment scope and objectives.
 - Review network configuration and connectivity.
-- Identify reachable network hosts.
-- Perform TCP port discovery and scanning.
+- Perform host discovery and network reconnaissance.
+- Identify accessible TCP ports.
 - Enumerate discovered network services.
-- Investigate service versions and operating system indicators.
-- Validate HTTP and HTTPS service responses.
+- Investigate service and operating system indicators.
+- Validate HTTP and HTTPS responses.
 - Review relevant web security headers.
 - Research potential security weaknesses.
-- Document observations and security recommendations.
+- Document observations and recommendations.
 
 ## 🛠️ Technical Skills & Tools
 
-### 💻 Linux & Network Administration
+### 💻 Linux & Networking
 
 - Kali Linux
 - Linux command-line operations
 - Network configuration and troubleshooting
-- IP addressing fundamentals
+- IP addressing and subnet fundamentals
 - TCP/IP networking
-- Host connectivity testing
+- Network connectivity testing
 - Linux service identification
 
-### 🔐 Cybersecurity & Network Assessment
+### 🔐 Cybersecurity
 
 - Network reconnaissance
 - Host discovery
 - TCP port scanning
-- Service and version enumeration
+- Service enumeration
 - Basic operating system fingerprinting
 - HTTP/HTTPS inspection
-- SSL/TLS security inspection
-- Web security-header analysis
+- Security-header analysis
 - Vulnerability research
 - Security risk assessment
-- Evidence collection and technical reporting
+- Evidence collection
+- Technical reporting
 
 ### 🧰 Tools & Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/Curl-073551?style=for-the-badge&logo=curl&logoColor=white" alt="cURL"/>
-  <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white" alt="OpenSSL"/>
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/cURL-073551?style=for-the-badge&logo=curl" />
+  <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
 </p>
 
 ---
 
-## 🚀 Assessment Workflow
+## 🚀 Assessment Methodology
 
-The project followed a structured assessment process to ensure that activities were documented and observations could be traced to supporting evidence.
+The assessment followed a structured technical workflow:
 
-| Phase | Activity | Description |
+| Phase | Activity | Purpose |
 |:---:|---|---|
-| 01 | Planning | Established assessment objectives and scope. |
-| 02 | Discovery | Examined network configuration and host connectivity. |
-| 03 | Scanning | Conducted network and TCP port discovery using Nmap. |
-| 04 | Enumeration | Investigated discovered network services. |
-| 05 | Validation | Examined service responses using supporting tools. |
-| 06 | Analysis | Reviewed security observations and potential risks. |
-| 07 | Reporting | Documented findings, evidence, and recommendations. |
+| 01 | Planning | Define assessment objectives and scope |
+| 02 | Discovery | Examine network configuration and connectivity |
+| 03 | Reconnaissance | Identify reachable hosts |
+| 04 | Scanning | Discover accessible TCP ports |
+| 05 | Enumeration | Investigate exposed network services |
+| 06 | Validation | Examine service responses and security headers |
+| 07 | Analysis | Research potential security weaknesses |
+| 08 | Reporting | Document findings and recommendations |
 
-## 📊 Key Assessment Observations
+## 📊 Key Assessment Findings
 
 The assessment identified a web service associated with NessusWWW during service enumeration.
 
@@ -127,19 +119,27 @@ The assessment identified a web service associated with NessusWWW during service
 | HTTP response | HTTP 200 OK |
 | Exact software version | Not established |
 | Confirmed exploitable vulnerability | None identified |
-| Assessment approach | Non-destructive |
+| Assessment technique | Non-destructive |
 
-### 🔍 Web Security Observations
+### 🔍 Web Security Analysis
 
-The assessment included a review of HTTP security-related headers, including:
+The assessment included examination of security-related HTTP headers:
 
 - HTTP Strict Transport Security (HSTS)
 - Content Security Policy (CSP)
 - X-Frame-Options
 - X-Content-Type-Options
-- Legacy security headers
+- Other HTTP response headers
 
-These observations provide areas for further security configuration review. Header observations alone do not establish that a service is vulnerable or exploitable.
+These observations provide opportunities for further configuration review. The presence or absence of individual headers does not independently establish exploitability.
+
+### ⚠️ Important Technical Observation
+
+The assessment evidence requires further validation of the target's identity and network separation from the Kali assessment machine.
+
+An observed IP address overlap means the results should not be presented as definitive evidence of a separate Linux target until the environment is verified.
+
+---
 
 ## 📁 Repository Structure
 
@@ -147,13 +147,13 @@ These observations provide areas for further security configuration review. Head
 linux-internal-assessment/
 │
 ├── discovery/
-│   └── Host discovery and network records
+│   └── Network discovery records
 │
 ├── enumeration/
 │   └── Service enumeration results
 │
 ├── evidence/
-│   └── Screenshots and assessment evidence
+│   └── Assessment screenshots and evidence
 │
 ├── planning/
 │   └── Scope and assessment planning
@@ -172,77 +172,74 @@ linux-internal-assessment/
 
 ## 📸 Evidence & Documentation
 
-The `evidence/` directory contains supporting records intended to demonstrate the assessment process.
+The repository maintains supporting evidence to document the assessment process and technical observations.
 
-Evidence areas include:
+Evidence categories include:
 
-- Assessment planning and scope
-- Kali Linux network configuration
-- Target connectivity testing
+- Network configuration
 - Host discovery
+- Connectivity testing
 - TCP port scanning
-- Full port scanning
-- Service version detection
-- Service validation
-- Operating system identification
 - Service enumeration
+- HTTP/HTTPS validation
+- Operating system identification
+- Security analysis
 
-The evidence supports the assessment workflow and provides a basis for reviewing the documented technical observations.
+## 📑 Assessment Reports
 
-## 📑 Technical Reports
+Technical documentation and assessment findings are maintained in the `reports/` directory.
 
-The `reports/` directory contains the technical documentation produced during the assessment.
-
-- [Final Assessment Report](reports/04-final-report.md)
-- [Additional Assessment Reports](reports/)
-
-## ⚠️ Scope & Limitations
-
-This project was conducted using non-destructive assessment techniques within a controlled lab environment.
-
-The following limitations apply:
-
-- Exploitation testing was not performed.
-- No confirmed exploitable vulnerability was established.
-- The exact Nessus software version was not verified.
-- Some operating system identification observations require further validation.
-- Remediation was not independently tested.
-- The identity and separation of the assessment target should be verified before treating the results as an assessment of a separate Linux host.
-
-The results represent documented assessment observations and should not be interpreted as a complete security audit or penetration test.
-
-## 🔧 Future Improvements
-
-- Verify the target host's identity and network configuration.
-- Resolve any overlapping Kali and target IP addresses.
-- Revalidate operating system identification results.
-- Expand service and TLS configuration analysis.
-- Conduct further authorized vulnerability validation.
-- Document remediation recommendations in greater detail.
-- Perform remediation verification.
-- Expand the assessment using additional controlled Linux lab environments.
+The reports directory contains the project's assessment documentation, findings, and supporting analysis.
 
 ---
 
-## 🎓 Skills Developed Through This Project
+## ⚠️ Assessment Scope & Limitations
 
-This practical project contributes to the development of skills in:
+This project used non-destructive assessment techniques within a controlled lab environment.
+
+Important limitations:
+
+- Exploitation testing was not performed.
+- No confirmed exploitable vulnerability was identified.
+- The exact Nessus software version was not established.
+- Some operating system identification observations require further verification.
+- Remediation was not independently validated.
+- Target identity and separation from the Kali assessment machine require verification.
+- Findings should be interpreted within the limitations of the available assessment evidence.
+
+The documented observations represent the evidence collected during this assessment. They are not a substitute for a complete penetration test or security audit.
+
+## 🔧 Future Improvements
+
+- Verify target host identity and network separation.
+- Resolve overlapping assessment and target IP addresses.
+- Improve operating system identification validation.
+- Expand service and TLS configuration analysis.
+- Conduct additional authorized vulnerability validation.
+- Document remediation recommendations.
+- Perform remediation verification.
+- Extend testing to additional Linux lab environments.
+
+---
+
+## 🎓 Professional Skills Demonstrated
+
+This project demonstrates practical development in:
 
 - Linux system administration
 - Network configuration and troubleshooting
-- TCP/IP networking fundamentals
+- TCP/IP networking
 - Network reconnaissance
 - Nmap scanning and enumeration
 - Service identification and validation
 - HTTP/HTTPS security analysis
 - Vulnerability research
 - Cybersecurity assessment methodology
-- Technical documentation
-- Evidence collection and reporting
+- Evidence collection and technical reporting
 
 ## 🎯 Career Interests
 
-Interested in applying and developing practical technical skills in:
+Interested in entry-level opportunities and practical experience in:
 
 - IT Support Technician
 - IT Help Desk Analyst
@@ -257,14 +254,14 @@ Interested in applying and developing practical technical skills in:
 
 ## 🤝 Let's Connect
 
-I am continuously developing practical skills in IT support, Linux administration, networking, and cybersecurity through hands-on technical projects and structured learning.
+I am continuously developing practical technical skills in Linux administration, IT support, networking, and cybersecurity through hands-on projects and structured learning.
 
 <p align="center">
   <a href="https://github.com/samuelmuchirasec">
-    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/samuel-murimi-39a3b53a4/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 

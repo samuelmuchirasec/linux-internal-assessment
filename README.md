@@ -1,18 +1,28 @@
+ <div align="center">
 
-&#x20;\<p align="center">   \<img src="./banner.png" width="100%" alt="Linux Internal Network Security Assessment Banner"> \</p>
+# 🛡️ LINUX INTERNAL NETWORK SECURITY ASSESSMENT
 
-\<h1 align="center">Linux Internal Network Security Assessment\</h1>
+### `RECONNAISSANCE` • `ENUMERATION` • `ANALYSIS` • `RISK ASSESSMENT`
 
-\<p align="center">
-&#x20; \<strong>Practical Network Reconnaissance, Service Enumeration & Security Risk Assessment\</strong>
-\</p>
+**Practical Network Security | Kali Linux | Nmap | Linux Administration**
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Kali%20Linux-blue?logo=kalilinux&logoColor=white](https://img.shields.io/badge/Platform-Kali%20Linux-blue?logo=kalilinux\&logoColor=white)" alt="Kali Linux">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Network%20Security-00bcd4](https://img.shields.io/badge/Focus-Network%20Security-00bcd4)" alt="Network Security">
-&#x20; \<img src="[https://img.shields.io/badge/Tools-Nmap%20%7C%20Curl%20%7C%20OpenSSL-orange](https://img.shields.io/badge/Tools-Nmap%20%7C%20Curl%20%7C%20OpenSSL-orange)" alt="Tools">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" alt="Completed">
-\</p>
+[![Kali Linux](https://img.shields.io/badge/Kali_Linux-Security-blue?logo=kalilinux&logoColor=white)](https://www.kali.org/)
+![Network Security](https://img.shields.io/badge/Network-Security-00bcd4)
+![Nmap](https://img.shields.io/badge/Tool-Nmap-1679A7)
+![Linux](https://img.shields.io/badge/Platform-Linux-black?logo=linux)
+![Status](https://img.shields.io/badge/Assessment-Completed-success)
+
+---
+
+`01` NETWORK DISCOVERY　 →　 `02` PORT SCANNING　 →　 `03` SERVICE ENUMERATION
+
+`04` SECURITY ANALYSIS　 →　 `05` RISK ASSESSMENT
+
+---
+
+**Documenting practical skills. Building technical experience. Strengthening security.**
+
+</div>
 
 ---
 
@@ -38,20 +48,18 @@ It demonstrates practical cybersecurity skills using Kali Linux and commonly use
 
 ## 3. Tools & Technologies
 
-| Tool       | Purpose                                   |
-| ---------- | ----------------------------------------- |
-| Kali Linux | Security assessment environment           |
-| Nmap       | Host discovery and port scanning          |
-| Curl       | HTTP service validation                   |
-| OpenSSL    | SSL/TLS inspection                        |
-| Linux CLI  | Network configuration and troubleshooting |
-| Git        | Version control                           |
-| GitHub     | Project hosting and documentation         |
-| Markdown   | Technical reporting                       |
+| Tool | Purpose |
+|---|---|
+| Kali Linux | Security assessment environment |
+| Nmap | Host discovery and port scanning |
+| Curl | HTTP service validation |
+| OpenSSL | SSL/TLS inspection |
+| Linux CLI | Network configuration and troubleshooting |
+| Git | Version control |
+| GitHub | Project hosting and documentation |
+| Markdown | Technical reporting |
 
 ## 4. Assessment Methodology
-
-The assessment followed a structured, non-destructive workflow:
 
 1. **Planning:** Defined assessment objectives and scope.
 2. **Discovery:** Examined network configuration and host connectivity.
@@ -65,18 +73,16 @@ The assessment followed a structured, non-destructive workflow:
 
 A web service associated with NessusWWW was identified on TCP port `8834`.
 
-| Assessment Area                     | Observation                        |
-| ----------------------------------- | ---------------------------------- |
-| Identified service                  | NessusWWW-associated HTTPS service |
-| Port                                | TCP 8834                           |
-| HTTP response                       | HTTP 200 OK                        |
-| Exact software version              | Not established                    |
-| Confirmed exploitable vulnerability | None identified                    |
-| Testing approach                    | Non-destructive                    |
+| Assessment Area | Observation |
+|---|---|
+| Identified service | NessusWWW-associated HTTPS service |
+| Port | TCP 8834 |
+| HTTP response | HTTP 200 OK |
+| Exact software version | Not established |
+| Confirmed exploitable vulnerability | None identified |
+| Testing approach | Non-destructive |
 
 ### Security Header Observations
-
-The assessment documented observations involving:
 
 - HTTP Strict Transport Security (HSTS)
 - Content Security Policy (CSP)
@@ -84,14 +90,13 @@ The assessment documented observations involving:
 - X-Content-Type-Options
 - Legacy security headers
 
-These observations require interpretation in the context of the service configuration. They do not independently establish an exploitable vulnerability.
+These observations require interpretation in the context of the service configuration and do not independently establish an exploitable vulnerability.
 
 ## 6. Repository Structure
 
 ```text
 linux-internal-assessment/
 │
-├── banner.png
 ├── discovery/
 ├── enumeration/
 ├── evidence/
@@ -105,9 +110,7 @@ linux-internal-assessment/
 
 ## 7. Evidence Collection
 
-The `evidence/` directory contains screenshots and supporting records documenting the assessment process.
-
-Evidence includes:
+The `evidence/` directory contains screenshots and supporting records documenting:
 
 - Assessment scope and planning
 - Kali Linux network configuration
@@ -120,8 +123,6 @@ Evidence includes:
 - Service enumeration
 
 ## 8. Reports
-
-The `reports/` directory contains the technical assessment documentation.
 
 - [Final Assessment Report](reports/04-final-report.md)
 - [Risk Assessment and Supporting Reports](reports/)
@@ -143,8 +144,6 @@ The `reports/` directory contains the technical assessment documentation.
 - Git and GitHub
 
 ## 10. Scope & Limitations
-
-This was a controlled, non-destructive assessment.
 
 - Exploitation testing was not performed.
 - No confirmed exploitable vulnerability was established.
@@ -171,6 +170,12 @@ My interests include entry-level IT support, junior network support, security op
 
 ---
 
-\<p align="center">   \<strong>Documenting practical skills. Building technical experience. Strengthening security.\</strong> \</p>
+<div align="center">
 
-\<p align="center">   \<a href="[https://github.com/samuelmuchirasec](https://github.com/samuelmuchirasec)">Visit My GitHub Profile\</a> \</p>
+### BUILDING • LEARNING • SECURING
+
+**Practical skills. Technical growth. Stronger security.**
+
+[GitHub Profile](https://github.com/samuelmuchirasec)
+
+</div>
